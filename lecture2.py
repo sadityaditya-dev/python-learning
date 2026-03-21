@@ -48,21 +48,21 @@
 #     print("it is same")
 # else:
 #     print ("not")
-    
+
 # copy_list_2 = list_2.copy()
 # copy_list_2.reverse()
 # if(copy_list_2  == list_2):
 #     print("it is same")
 # else:
 #     print ("not")
-    
+
 # copy_list_3 = list_3.copy()
 # copy_list_3.reverse()
 # if(copy_list_3 == list_3):
 #     print("it is same")
 # else:
 #     print ("not")
-    
+
 # copy_list_4 = list_4.copy()
 # copy_list_4.reverse()
 # if(copy_list_4 == list_4):
@@ -76,6 +76,6 @@ print("Total student got A are:",tup.count("a"))
 print("Total student got B are:",tup.count("b"))
 print("Total student got C are:",tup.count("c"))
 
-number= [1,3 ,5,7,9,8,2,4]
-number.sort()
-print(number)
+num = [1,3 ,5,7,9,8,2,4]
+num.sort()
+print(num)
